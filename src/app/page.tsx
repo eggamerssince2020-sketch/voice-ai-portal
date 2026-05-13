@@ -391,7 +391,7 @@ function Header() {
 
 function CallTranscript() {
   return (
-    <div className="flex h-full flex-col rounded-xl border border-zinc-800 bg-zinc-900/50 overflow-hidden animate-fade-up">
+    <div className="flex max-h-[40vh] lg:max-h-none lg:h-full flex-col rounded-xl border border-zinc-800 bg-zinc-900/50 overflow-hidden animate-fade-up shrink-0 lg:shrink">
       {/* Card Header */}
       <div className="flex items-center justify-between border-b border-zinc-800 px-5 py-3.5">
         <div className="flex items-center gap-2.5">
@@ -529,7 +529,7 @@ function LogicCanvas() {
   }, []);
 
   return (
-    <div className="relative flex h-full flex-col rounded-xl border border-zinc-800 bg-zinc-900/50 overflow-hidden animate-fade-up delay-200">
+    <div className="relative flex h-[500px] lg:h-full flex-col rounded-xl border border-zinc-800 bg-zinc-900/50 overflow-hidden animate-fade-up delay-200 shrink-0 lg:shrink">
       {/* Overlay Title */}
       <div className="absolute top-4 left-5 z-10 flex items-center gap-2">
         <div className="flex h-7 w-7 items-center justify-center rounded-md bg-blue-600/15 text-blue-400">
@@ -597,7 +597,7 @@ export default function Home() {
     <div className="flex h-screen flex-col bg-black">
       <Header />
 
-      <main className="flex-1 grid grid-cols-[35%_65%] gap-4 p-4 min-h-0">
+      <main className="flex-1 flex flex-col lg:grid lg:grid-cols-[35%_65%] gap-4 p-4 min-h-0 overflow-y-auto lg:overflow-hidden">
         {/* Left: Call Transcript */}
         <CallTranscript />
 
